@@ -2,4 +2,4 @@
 
 What you can find here
 * [[Instruction Manual]]
-* Documentation and stuff
+* [[Documentation]]
